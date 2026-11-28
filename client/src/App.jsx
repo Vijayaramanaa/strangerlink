@@ -127,6 +127,23 @@ export default function App() {
     return () => window.removeEventListener("popstate", handlePop);
   }, []);
 
+  // Keep document title & robots meta aligned with active route
+  useEffect(() => {
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (currentRoute === "admin") {
+      document.title = "StrangerLink™ Admin Console";
+      if (robotsMeta) robotsMeta.setAttribute("content", "noindex, nofollow");
+    } else {
+      document.title = "StrangerLink™ – Free 1-on-1 Random Video, Voice & Text Chat";
+      if (robotsMeta) {
+        robotsMeta.setAttribute(
+          "content",
+          "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        );
+      }
+    }
+  }, [currentRoute]);
+
   // ── App State Machine ────────────────────────────────────────
   const [appState, setAppState] = useState(() => {
     try {

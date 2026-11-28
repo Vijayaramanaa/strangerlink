@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /strangelink
+Allow: /
+Disallow: /adminconsole
+
+Sitemap: https://client-six-beryl-95.vercel.app/sitemap.xml

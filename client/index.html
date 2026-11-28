@@ -4,31 +4,60 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- SEO -->
-    <title>StrangerLink™ – 1-on-1 Random Video & Text Chat</title>
-    <meta name="description" content="Connect instantly with random strangers via secure, private P2P video and text chat. No registration required. 18+ only." />
-    <meta name="keywords" content="random video chat, stranger chat, omegle alternative, p2p video chat, anonymous chat" />
-    <meta name="robots" content="index, follow" />
+    <!-- Primary SEO -->
+    <title>StrangerLink™ – Free 1-on-1 Random Video, Voice & Text Chat</title>
+    <meta name="description" content="Connect instantly with random strangers worldwide via free, encrypted peer-to-peer (P2P) video, voice, and text chat. No signup or registration required. 18+ only." />
+    <meta name="keywords" content="StrangerLink, random video chat, stranger chat, omegle alternative, free p2p video chat, anonymous voice chat, text chat with strangers, WebRTC video chat" />
+    <meta name="author" content="StrangerLink" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#06b6d4" />
+    <link rel="canonical" href="https://client-six-beryl-95.vercel.app/strangelink" />
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="StrangerLink – Random Video Chat" />
-    <meta property="og:description" content="Instant P2P video chat with strangers. Free, private, no signup." />
+    <!-- Open Graph / Facebook / WhatsApp / Discord -->
+    <meta property="og:title" content="StrangerLink™ – Free 1-on-1 Random Video, Voice & Text Chat" />
+    <meta property="og:description" content="Instant 1-on-1 peer-to-peer video, voice, and text chat with strangers worldwide. 100% free, private, no signup required." />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://client-six-beryl-95.vercel.app/strangelink" />
+    <meta property="og:site_name" content="StrangerLink" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StrangerLink™ – Free 1-on-1 Random Video, Voice & Text Chat" />
+    <meta name="twitter:description" content="Instant encrypted P2P video, voice, and text chat with random strangers. 100% free, zero registration." />
 
     <!-- Age Restriction Notice -->
     <meta name="rating" content="adult" />
     <meta name="age-rating" content="18+" />
 
-    <!-- Content Security Policy - strict for production -->
-    <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com; connect-src 'self' wss: ws:;"> -->
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "StrangerLink",
+        "url": "https://client-six-beryl-95.vercel.app/strangelink",
+        "description": "Free 1-on-1 peer-to-peer random video, voice, and text chat platform with no registration required.",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Web",
+        "browserRequirements": "Requires WebRTC-compatible browser",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-    <!-- Trademark Favicon -->
+    <!-- Trademark Favicon & Apple Touch Icon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
   </head>
   <body class="bg-surface-900 text-white antialiased">
     <div id="root"></div>
